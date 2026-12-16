@@ -1,7 +1,7 @@
 # Hi, I'm Trapti Bisen 👋
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/trapti-bisen-01518b188/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile"/>
   </a>
 </p>
@@ -137,7 +137,7 @@ Seeking opportunities where I can leverage my 4.5 years of IT experience, analyt
 I'm open to connecting with professionals, discussing technology, collaborating on projects, and exploring career opportunities.
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/trapti-bisen-01518b188/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
