@@ -1,80 +1,145 @@
 # Hi, I'm Trapti Bisen 👋
 
-**Data Analyst | SQL · Python · Power BI | Data Quality & Reporting**
+<p align="left">
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile"/>
+  </a>
+</p>
 
+### Data Analyst | SQL | Python | Power BI | GIS | AI & LLMs
 
-I turn raw, messy data into clean, reliable insights that help teams make decisions. With **4+ years of experience** as a System Engineer at **TCS**, I work with large datasets, focusing on data validation, cleaning and accuracy. I'm now moving into a dedicated **Data Analyst** role and am open to new opportunities.
+📍 India
 
----
+## 👩‍💻 About Me
 
-## 🔍 What I Do
+I'm an IT professional with **4.5 years of experience at Tata Consultancy Services (TCS)**, working across data transformation, data validation, GIS-based projects, and enterprise operations.
 
-- Validate, clean and transform large datasets so they are accurate and ready for business use
-- Query and analyse data with SQL (joins, aggregations, duplicate and mismatch checks)
-- Automate repetitive data checks with Python to save manual effort and reduce errors
-- Build dashboards and reports in Power BI that make numbers easy to understand
+I enjoy transforming complex data into meaningful insights using analytical tools and technologies. My technical experience includes SQL, Python, Power BI, ArcGIS Desktop, and enterprise applications.
 
----
+I'm also actively exploring and integrating **Large Language Models (LLMs) and AI-powered tools** into my day-to-day work to enhance project workflows, improve productivity, solve technical challenges, and continuously develop my skills.
 
-## 🛠️ Skills
-
-| Area | Tools |
-|---|---|
-| **Querying and analysis** | SQL (JOINs, GROUP BY, HAVING, data validation) |
-| **Data cleaning and automation** | Python (Pandas) |
-| **Visualisation and reporting** | Power BI |
-| **Programming** | Python |
-| **Enterprise tools** | SAP |
-| **Cloud** | AWS (hands-on labs) |
-| **Design and CAD** | AutoCAD |
-| **Ways of working** | Agile |
+🎯 Currently exploring opportunities in **Data Analytics and Data-Driven Technologies**.
 
 ---
 
-## 💼 Experience
+## 🛠️ Technical Skills
 
-### System Engineer, Tata Consultancy Services (TCS)
-**4.5 years**
+**Data Analysis & Querying**
+- SQL (JOINs, GROUP BY, HAVING, Aggregations, Data Validation)
+- Data Cleaning, Data Transformation & Data Quality
 
-**UK Power Networks (UKPN), Data Transformation**
-- Validated and cleaned large datasets, and improved data accuracy and mapping quality
-- Used **SQL** to extract and filter asset and location records, join multiple tables, and find duplicates, missing values and mismatched records
-- Checked data after every update by comparing counts and totals, so data was correct before reporting
-- Used **Python (Pandas)** to handle nulls, remove duplicates, standardise formats and merge data from different sources
-- Wrote reusable scripts that automate repetitive checks as new data arrives
+**Programming & Automation**
+- Python
+- Pandas
 
-**Medtronic, Supplier Quality (medical devices)**
-- Worked on supplier qualification, PPAP, ASL management, quality issue resolution and ECO implementation
-- Used PLM tools such as Windchill, Enovia and Agile
+**Data Visualization & Reporting**
+- Microsoft Power BI
+- Dashboard Development & Reporting
+
+**GIS Technologies**
+- ArcGIS Desktop
+- Experience working on GIS-based projects
+
+**AI & Emerging Technologies**
+- Large Language Models (LLMs)
+- AI-assisted Development & Problem Solving
+- Generative AI Tools
+
+**Enterprise & Cloud Technologies**
+- SAP
+- AWS (Hands-on Labs)
+
+**Additional Technical Skills**
+- C++
+- AutoCAD
+- Agile Methodology
 
 ---
 
-## 🎓 Education and Certifications
+## 💼 Professional Experience
 
-- **B.Tech, Mechanical Engineering**, Oriental Group of Institutes (2018–2022)
-- **AWS Cloud** certification and hands-on lab practice
-- **AutoCAD / CAD**, CIPET, Bhopal
-- **Data Analyst Bootcamp** (beginner to advanced), Udemy, in progress
-- **Internship**, CIPET, Bhopal: CNC programming (2 months)
+### System Engineer | Tata Consultancy Services (TCS)
+
+**4.5 Years of Professional Experience**
+
+**Project: UK Power Networks (UKPN) – GIS & Data Transformation**
+
+- Worked on a GIS-based project involving data transformation and validation.
+- Performed data cleaning, quality checks, and data consistency activities.
+- Used SQL and Python to support data analysis and validation workflows.
+- Utilized ArcGIS Desktop as part of GIS-related project activities.
+- Worked on improving data accuracy and maintaining data integrity.
+
+**Project: Medtronic – Supplier Quality**
+
+- Worked on supplier qualification, PPAP, ASL management, and quality issue resolution.
+- Supported Engineering Change Order (ECO) implementation.
+- Worked with enterprise PLM platforms including Windchill, Enovia, and Agile.
+
+---
+
+## 🤖 AI & LLM Exploration
+
+I actively explore Large Language Models (LLMs) and Generative AI to improve my technical capabilities and everyday project workflows.
+
+- Using LLM-powered tools for technical problem-solving and research.
+- Leveraging AI to improve productivity and project development workflows.
+- Exploring AI-assisted coding, debugging, and documentation.
+- Continuously experimenting with emerging AI technologies and practical applications.
+
+---
+
+## 📊 Data Analytics Projects
+
+I'm continuously developing my practical portfolio and technical capabilities.
+
+**Areas of Focus:**
+- SQL – Data Analysis, Joins, Aggregations, and Business Queries.
+- Python – Data Cleaning, Exploratory Data Analysis (EDA), and Automation.
+- Power BI – Interactive Dashboards, Data Visualization, and Business Reporting.
+- AI & LLMs – Exploring AI-assisted workflows and productivity improvements.
+
+*Explore my GitHub repositories for project implementations and hands-on work.*
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech) – Mechanical Engineering**  
+Oriental Group of Institutes | 2018–2022
+
+**Additional Learning**
+- AWS Cloud Certification and Hands-on Labs
+- Data Analyst Bootcamp – Udemy (In Progress)
+- AutoCAD / CAD – CIPET, Bhopal
+- CNC Programming Internship – CIPET, Bhopal
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced SQL and data analysis techniques
-- Power BI dashboards and storytelling with data
-- AWS cloud services through hands-on practice
+- Advanced SQL and Data Analytics
+- Python for Data Analysis and Automation
+- Power BI Dashboard Development
+- Generative AI, LLMs, and AI-powered Applications
+- AWS Cloud Fundamentals
 
 ---
 
-## 🎯 Looking For
+## 🎯 Career Objective
 
-A **Data Analyst** role where I can use SQL, Python and Power BI more deeply, work with new technologies, and keep growing.
+Seeking opportunities where I can leverage my 4.5 years of IT experience, analytical thinking, and technical skills in SQL, Python, Power BI, GIS, and emerging AI technologies to solve business problems and deliver meaningful results.
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
-- 💼 LinkedIn: *https://www.linkedin.com/in/trapti-bisen-01518b188/*
+I'm open to connecting with professionals, discussing technology, collaborating on projects, and exploring career opportunities.
 
-*Thanks for stopping by!*
+<p align="left">
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
+⭐ Thank you for visiting my GitHub profile!
